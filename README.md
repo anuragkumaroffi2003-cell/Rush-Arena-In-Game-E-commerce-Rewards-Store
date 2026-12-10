@@ -123,7 +123,7 @@ The following are proposed metrics for evaluating the concept, not measured resu
 ## 10. Project Links
 
 - **Live Prototype:** https://rush-arena-game-comm-bol6.bolt.host
-- **Source Code:** Add GitHub source code link when available.
+- **Source Code:** [Download Prototype Source Code](Ingame_ecommerce.zip)
 
 ---
 
